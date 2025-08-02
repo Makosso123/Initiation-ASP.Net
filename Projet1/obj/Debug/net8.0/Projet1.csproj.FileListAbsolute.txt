@@ -1,0 +1,14 @@
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\bin\Debug\net8.0\Projet1.exe
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\bin\Debug\net8.0\Projet1.deps.json
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\bin\Debug\net8.0\Projet1.runtimeconfig.json
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\bin\Debug\net8.0\Projet1.dll
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\bin\Debug\net8.0\Projet1.pdb
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\obj\Debug\net8.0\Projet1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\obj\Debug\net8.0\Projet1.AssemblyInfoInputs.cache
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\obj\Debug\net8.0\Projet1.AssemblyInfo.cs
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\obj\Debug\net8.0\Projet1.csproj.CoreCompileInputs.cache
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\obj\Debug\net8.0\Projet1.dll
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\obj\Debug\net8.0\refint\Projet1.dll
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\obj\Debug\net8.0\Projet1.pdb
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\obj\Debug\net8.0\Projet1.genruntimeconfig.cache
+C:\Users\leone\source\repos\Solution_Projet1\Projet1\obj\Debug\net8.0\ref\Projet1.dll
